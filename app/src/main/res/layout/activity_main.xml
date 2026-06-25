@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/edtMensagem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_marginTop="136dp"
+        android:hint="Digite uma mensagem"
+
+
+        android:inputType="text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnEnviar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Enviar"
+
+        app:layout_constraintTop_toBottomOf="@id/edtMensagem"
+        app:layout_constraintStart_toStartOf="@id/edtMensagem"
+        app:layout_constraintEnd_toEndOf="@id/edtMensagem"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnHistorico"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Histórico"
+
+        app:layout_constraintTop_toBottomOf="@id/btnEnviar"
+        app:layout_constraintStart_toStartOf="@id/btnEnviar"
+        app:layout_constraintEnd_toEndOf="@id/btnEnviar"
+        android:layout_marginTop="8dp"/>
+
+    <ImageView
+        android:id="@+id/imgRobo"
+        android:layout_width="333dp"
+        android:layout_height="434dp"
+        android:layout_marginTop="200dp"
+        android:contentDescription="Robô Marciano"
+        android:src="@drawable/robo_marciano"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
